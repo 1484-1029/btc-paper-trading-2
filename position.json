@@ -1,6 +1,6 @@
 {
-  "position": "long",
-  "entry_price": 8088434.0,
-  "entry_date": "2026-12-04",
-  "amount_btc": 0.0006
+  "position": "none",
+  "entry_price": 0,
+  "entry_date": "",
+  "amount_btc": 0
 }
